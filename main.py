@@ -1,5 +1,6 @@
 import requests
 import time
+import os
 
 TOKEN = os.getenv("TOKEN")
 WEB_APP_URL = os.getenv("WEB_APP_URL")
@@ -47,3 +48,4 @@ while True:
 
 
     time.sleep(1)
+
