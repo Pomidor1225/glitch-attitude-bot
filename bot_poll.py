@@ -1,8 +1,8 @@
 import requests
 import time
 
-TOKEN = "8421384323:AAH810RP0oGB27rswkGwtbGnndypUKbVjeY"
-WEB_APP_URL = "https://Pomidor1225.github.io"
+TOKEN = os.getenv("TOKEN")
+WEB_APP_URL = os.getenv("WEB_APP_URL")
 
 API = f"https://api.telegram.org/bot{TOKEN}"
 offset = 0
@@ -44,5 +44,6 @@ while True:
 
     except Exception as e:
         print("Ошибка:", e)
+
 
     time.sleep(1)
